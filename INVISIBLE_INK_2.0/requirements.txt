@@ -1,0 +1,12 @@
+# Invisible Ink 2.0 - tested with Python 3.12 (use Python 3.10, 3.11 or 3.12)
+# TensorFlow does not yet support Python 3.13+.
+streamlit>=1.42,<2.0
+pillow>=10.3,<13
+numpy>=1.26,<2.1
+cryptography>=42.0
+scikit-learn>=1.4,<2.0
+pandas>=2.1,<3.0
+matplotlib>=3.8,<4.0
+joblib>=1.3,<2.0
+tensorflow>=2.16,<2.19
+pytest>=8.0,<10.0

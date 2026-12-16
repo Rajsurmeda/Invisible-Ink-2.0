@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets and user data - never commit these
+*.env
+output/*
+!output/.gitkeep
+
+# Datasets and trained models are generated locally
+dataset/cover/*
+dataset/stego/*
+!dataset/cover/.gitkeep
+!dataset/stego/.gitkeep
+dataset/metadata.csv
+dataset/cover_register.csv
+models/random_forest/*
+models/cnn/*
+!models/random_forest/.gitkeep
+!models/cnn/.gitkeep

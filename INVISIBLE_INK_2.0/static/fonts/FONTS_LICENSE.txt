@@ -1,0 +1,5 @@
+Bundled fonts (so the app looks the same without internet):
+- Sora (c) The Sora Project Authors - SIL Open Font License 1.1 - https://github.com/sora-xor/sora-font
+- Plus Jakarta Sans (c) The Plus Jakarta Sans Project Authors - SIL Open Font License 1.1 - https://github.com/tokotype/PlusJakartaSans
+- JetBrains Mono (c) The JetBrains Mono Project Authors - SIL Open Font License 1.1 - https://github.com/JetBrains/JetBrainsMono
+The SIL Open Font License 1.1 permits free use, embedding and redistribution: https://openfontlicense.org
